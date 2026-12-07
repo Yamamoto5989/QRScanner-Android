@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#3F51B5</color>
+    <string name="app_name">QRスキャナー</string>
+    <string name="copied_toast">コピーしました</string>
+    <string name="copy_button">コピー</string>
+    <string name="rescan_button">再スキャン</string>
+    <string name="result_label">読み取り結果</string>
+    <string name="share_as_image">QRコードの画像</string>
+    <string name="share_as_text">テキスト</string>
+    <string name="share_button">共有</string>
+    <string name="share_chooser_title">共有</string>
+    <string name="share_dialog_title">共有する内容を選択</string>
+    <string name="share_image_error">QRコード画像を作成できませんでした</string>
+    <string name="share_no_result">共有できる読み取り結果がありません</string>
+    <string name="waiting_message">カメラを起動しています…</string>
+    <style name="Theme.QRScanner" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#3F51B5</item>
+        <item name="colorPrimaryDark">#303F9F</item>
+        <item name="colorAccent">#FF4081</item>
+    </style>
+</resources>

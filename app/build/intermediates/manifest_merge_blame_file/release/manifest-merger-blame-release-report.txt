@@ -1,0 +1,210 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="jp.yamamoto5989.qr"
+4    android:versionCode="4"
+5    android:versionName="1.3.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:4:5-65
+11-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:4:22-62
+12
+13    <uses-feature
+13-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:5:5-7:35
+14        android:name="android.hardware.camera"
+14-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:6:9-47
+15        android:required="true" />
+15-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:7:9-32
+16    <uses-feature
+16-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:8:5-10:36
+17        android:name="android.hardware.camera.autofocus"
+17-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:9:9-57
+18        android:required="false" />
+18-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:10:9-33
+19    <uses-feature
+19-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:28:5-30:36
+20        android:name="android.hardware.camera.front"
+20-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:29:9-53
+21        android:required="false" />
+21-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:30:9-33
+22    <uses-feature
+22-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:36:5-38:36
+23        android:name="android.hardware.camera.flash"
+23-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:37:9-53
+24        android:required="false" />
+24-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:38:9-33
+25    <uses-feature
+25-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:39:5-41:36
+26        android:name="android.hardware.screen.landscape"
+26-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:40:9-57
+27        android:required="false" />
+27-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:41:9-33
+28    <uses-feature
+28-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:42:5-44:36
+29        android:name="android.hardware.wifi"
+29-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:43:9-45
+30        android:required="false" />
+30-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:44:9-33
+31
+32    <permission
+32-->[androidx.core:core:1.9.0] /home/yamamoto5989/.gradle/caches/transforms-3/2c572bfdb425e6c1375d05070450f3cb/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+33        android:name="jp.yamamoto5989.qr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+33-->[androidx.core:core:1.9.0] /home/yamamoto5989/.gradle/caches/transforms-3/2c572bfdb425e6c1375d05070450f3cb/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+34        android:protectionLevel="signature" />
+34-->[androidx.core:core:1.9.0] /home/yamamoto5989/.gradle/caches/transforms-3/2c572bfdb425e6c1375d05070450f3cb/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+35
+36    <uses-permission android:name="jp.yamamoto5989.qr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+36-->[androidx.core:core:1.9.0] /home/yamamoto5989/.gradle/caches/transforms-3/2c572bfdb425e6c1375d05070450f3cb/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+36-->[androidx.core:core:1.9.0] /home/yamamoto5989/.gradle/caches/transforms-3/2c572bfdb425e6c1375d05070450f3cb/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+37
+38    <application
+38-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:12:5-47:19
+39        android:allowBackup="true"
+39-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:13:9-35
+40        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+40-->[androidx.core:core:1.9.0] /home/yamamoto5989/.gradle/caches/transforms-3/2c572bfdb425e6c1375d05070450f3cb/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+41        android:extractNativeLibs="true"
+42        android:icon="@mipmap/ic_launcher"
+42-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:14:9-43
+43        android:label="@string/app_name"
+43-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:15:9-41
+44        android:roundIcon="@mipmap/ic_launcher_round"
+44-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:16:9-54
+45        android:supportsRtl="true"
+45-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:17:9-35
+46        android:theme="@style/Theme.QRScanner" >
+46-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:18:9-47
+47        <activity
+47-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:20:9-28:20
+48            android:name="jp.yamamoto5989.qr.MainActivity"
+48-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:21:13-41
+49            android:configChanges="orientation|screenSize|keyboardHidden"
+49-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:23:13-74
+50            android:exported="true" >
+50-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:22:13-36
+51            <intent-filter>
+51-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:24:13-27:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:25:17-69
+52-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:25:25-66
+53
+54                <category android:name="android.intent.category.LAUNCHER" />
+54-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:26:17-77
+54-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:26:27-74
+55            </intent-filter>
+56        </activity>
+57        <activity
+57-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:30:9-34:63
+58            android:name="jp.yamamoto5989.qr.FullSensorCaptureActivity"
+58-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:31:13-54
+59            android:screenOrientation="fullSensor"
+59-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:32:13-51
+60            android:theme="@style/zxing_CaptureTheme"
+60-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:33:13-54
+61            android:windowSoftInputMode="stateAlwaysHidden" />
+61-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:34:13-60
+62
+63        <!-- QRコード画像を他アプリへ共有するためのFileProvider -->
+64        <provider
+65            android:name="androidx.core.content.FileProvider"
+65-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:38:13-62
+66            android:authorities="jp.yamamoto5989.qr.fileprovider"
+66-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:39:13-64
+67            android:exported="false"
+67-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:40:13-37
+68            android:grantUriPermissions="true" >
+68-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:41:13-47
+69            <meta-data
+69-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:42:13-44:54
+70                android:name="android.support.FILE_PROVIDER_PATHS"
+70-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:43:17-67
+71                android:resource="@xml/file_paths" />
+71-->/home/yamamoto5989/project/source_code/QRScanner/app/src/main/AndroidManifest.xml:44:17-51
+72        </provider>
+73
+74        <activity
+74-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:47:9-53:63
+75            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+75-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:48:13-74
+76            android:clearTaskOnLaunch="true"
+76-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:49:13-45
+77            android:screenOrientation="sensorLandscape"
+77-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:50:13-56
+78            android:stateNotNeeded="true"
+78-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:51:13-42
+79            android:theme="@style/zxing_CaptureTheme"
+79-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:52:13-54
+80            android:windowSoftInputMode="stateAlwaysHidden" />
+80-->[com.journeyapps:zxing-android-embedded:4.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/52c7e1f12f0eee832c91b74498f3052a/transformed/jetified-zxing-android-embedded-4.3.0/AndroidManifest.xml:53:13-60
+81
+82        <provider
+82-->[androidx.emoji2:emoji2:1.2.0] /home/yamamoto5989/.gradle/caches/transforms-3/0f0c478ae3801544d21da65048166e43/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+83            android:name="androidx.startup.InitializationProvider"
+83-->[androidx.emoji2:emoji2:1.2.0] /home/yamamoto5989/.gradle/caches/transforms-3/0f0c478ae3801544d21da65048166e43/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+84            android:authorities="jp.yamamoto5989.qr.androidx-startup"
+84-->[androidx.emoji2:emoji2:1.2.0] /home/yamamoto5989/.gradle/caches/transforms-3/0f0c478ae3801544d21da65048166e43/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+85            android:exported="false" >
+85-->[androidx.emoji2:emoji2:1.2.0] /home/yamamoto5989/.gradle/caches/transforms-3/0f0c478ae3801544d21da65048166e43/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+86            <meta-data
+86-->[androidx.emoji2:emoji2:1.2.0] /home/yamamoto5989/.gradle/caches/transforms-3/0f0c478ae3801544d21da65048166e43/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+87-->[androidx.emoji2:emoji2:1.2.0] /home/yamamoto5989/.gradle/caches/transforms-3/0f0c478ae3801544d21da65048166e43/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+88                android:value="androidx.startup" />
+88-->[androidx.emoji2:emoji2:1.2.0] /home/yamamoto5989/.gradle/caches/transforms-3/0f0c478ae3801544d21da65048166e43/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/yamamoto5989/.gradle/caches/transforms-3/81cf0d341208e1615072a3d07143b717/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+90-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/yamamoto5989/.gradle/caches/transforms-3/81cf0d341208e1615072a3d07143b717/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+91                android:value="androidx.startup" />
+91-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/yamamoto5989/.gradle/caches/transforms-3/81cf0d341208e1615072a3d07143b717/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+94                android:value="androidx.startup" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+95        </provider>
+96
+97        <receiver
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+98            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+99            android:directBootAware="false"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+100            android:enabled="true"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+101            android:exported="true"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+102            android:permission="android.permission.DUMP" >
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+104                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+107                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+110                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+113                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/yamamoto5989/.gradle/caches/transforms-3/1cdb85cdca350f6724ef84561e5752f4/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+114            </intent-filter>
+115        </receiver>
+116    </application>
+117
+118</manifest>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- テーマアイコン用の単色版。色はシステムが壁紙に合わせて着色する(透明度だけが使われる) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M30,30H78V78H30Z M34,34V74H74V34Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M42,42H66V66H42Z" />
+</vector>

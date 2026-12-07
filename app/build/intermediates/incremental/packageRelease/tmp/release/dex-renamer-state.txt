@@ -1,0 +1,4 @@
+#Mon Dec 07 13:54:32 JST 2026
+base.0=/home/yamamoto5989/project/source_code/QRScanner/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

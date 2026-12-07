@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_launcher_monochrome
+id copyButton
+id rescanButton
+id resultTextView
+id shareButton
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string copied_toast
+string copy_button
+string rescan_button
+string result_label
+string share_as_image
+string share_as_text
+string share_button
+string share_chooser_title
+string share_dialog_title
+string share_image_error
+string share_no_result
+string waiting_message
+style Theme.QRScanner
+xml file_paths

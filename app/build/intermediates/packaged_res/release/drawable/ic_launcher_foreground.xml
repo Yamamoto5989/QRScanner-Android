@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 通常のアダプティブアイコン用の前景(白)。中央66dpのセーフゾーン内に収めている -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 枠 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M30,30H78V78H30Z M34,34V74H74V34Z" />
+    <!-- 中央の四角 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,42H66V66H42Z" />
+</vector>
