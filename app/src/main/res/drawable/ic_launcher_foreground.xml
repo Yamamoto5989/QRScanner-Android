@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 通常のアダプティブアイコン用の前景(白)。中央66dpのセーフゾーン内に収めている -->
+<!-- 通常アイコンの前景(白)。以前の円形アイコンと同じ比率の図形 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- 枠 -->
     <path
         android:fillColor="#FFFFFF"
         android:fillType="evenOdd"
-        android:pathData="M30,30H78V78H30Z M34,34V74H74V34Z" />
-    <!-- 中央の四角 -->
+        android:pathData="M39.5,39.5H68.5V68.5H39.5Z M41,41V67H67V41Z" />
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M42,42H66V66H42Z" />
+        android:pathData="M46.5,46.5H61.5V61.5H46.5Z" />
 </vector>

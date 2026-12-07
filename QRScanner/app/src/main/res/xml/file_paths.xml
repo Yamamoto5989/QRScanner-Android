@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 共有用に生成したQRコード画像の一時保存先(キャッシュ領域) -->
+    <cache-path name="shared_qr" path="shared_qr/" />
+</paths>
